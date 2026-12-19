@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore Beautiful Photographs</p>
+    </header>
+
+    <div class="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="birds">Birds</button>
+        <button data-filter="animals">Animals</button>
+        <button data-filter="flowers">Flowers</button>
+    </div>
+
+    <main class="gallery">
+
+        <div class="gallery-item" data-category="birds">
+            <img src="images/image1.avif" alt="Birds">
+        </div>
+
+        <div class="gallery-item" data-category="birds">
+            <img src="images/image2.avif" alt="Birds">
+        </div>
+
+        <div class="gallery-item" data-category="birds">
+            <img src="images/image3.avif" alt="Birds">
+        </div>
+
+        <div class="gallery-item" data-category="birds">
+            <img src="images/image4.avif" alt="Birds">
+        </div>
+
+         <div class="gallery-item" data-category="birds">
+            <img src="images/image5.avif" alt="Birds">
+        </div>
+
+         <div class="gallery-item" data-category="birds">
+            <img src="images/image6.avif" alt="Birds">
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="images/image7.avif" alt="Animals">
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="images/image8.avif" alt="Animals">
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="images/image9.avif" alt="Animals">
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="images/image10.avif" alt="Animals">
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="images/image11.avif" alt="Animals">
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="images/image12.avif" alt="Animals">
+        </div>
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/image13.avif" alt="Flowers">
+        </div>
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/image14.avif" alt="Flowers">
+        </div>
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/image15.avif" alt="Flowers">
+        </div>
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/image16.avif" alt="Flowers">
+        </div>
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/image17.avif" alt="Flowers">
+        </div>
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/image18.avif" alt="Flowers">
+        </div>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+
+        <button id="close" aria-label="Close">&times;</button>
+
+        <button id="prev" aria-label="Previous">&#10094;</button>
+
+        <img id="lightbox-img" src="" alt="Selected image">
+
+        <button id="next" aria-label="Next">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
